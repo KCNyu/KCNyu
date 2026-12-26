@@ -23,7 +23,7 @@ I focus on payments, risk and AI systems: software that makes high-stakes decisi
 
 ### Projects
 
-- **[clawock](https://github.com/KCNyu/clawock)** · An agent-driven investment desk for a real HK + US portfolio: bull-vs-bear debate, hard risk gates, and a daily scorecard that grades its own calls.
+- **[clawock](https://github.com/KCNyu/clawock)** · Open-source HK + US stock analysis & portfolio risk skills for Claude Code, Codex, OpenClaw and dsh: bull-vs-bear evidence, Python risk gates, and a [live code-graded scorecard](https://kcnyu.github.io/clawock/).
 - **[db_tutorial_cpp](https://github.com/KCNyu/db_tutorial_cpp)** · A SQLite clone written from scratch in C++: pager, B-tree, cursor and REPL.
 - **[Program-MSU](https://github.com/KCNyu/Program-MSU)** · A course guide for the MSU system-programming track.
 
